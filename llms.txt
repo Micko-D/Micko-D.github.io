@@ -1,0 +1,20 @@
+# Micko Domingo
+
+> Full-stack developer (Laravel, Next.js, Flutter) from Pangasinan, Philippines.
+
+## Who is Micko Domingo?
+Micko Domingo is a full-stack developer from Pangasinan, Philippines, who builds business systems with Laravel, Next.js and Flutter. Micko has worked at Rich-Tek IT Solutions Corporation since September 2024.
+
+## What has Micko Domingo built?
+A distribution ERP, an HR information system, two construction project management systems, a poultry production management system, and new features for a distribution system dating from 2012.
+
+## What is Micko Domingo's tech stack?
+Laravel, Filament, Livewire and Inertia on the back end; Next.js, React and Vue on the front end; Flutter for mobile; with Supabase, Docker, OrbStack, Render and DigitalOcean.
+
+## Is Micko Domingo open to new roles?
+Yes. Micko is open to mid-level full-stack roles and can be reached at mickodomingo16@gmail.com.
+
+## Links
+- Portfolio: https://micko-d.github.io/MickoD/
+- GitHub: https://github.com/Micko-D
+- LinkedIn: https://www.linkedin.com/in/mickod16/
