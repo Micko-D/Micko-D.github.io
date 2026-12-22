@@ -675,6 +675,10 @@ a { color: inherit; }
     color: var(--muted);
 }
 
+.faq > div { padding-block: 1.25rem; border-top: 1px solid var(--rule); }
+.faq h3 { font-size: 1.2rem; }
+.faq p { max-width: 70ch; margin-top: .25rem; color: var(--muted); }
+
 /* =========================================================
    Contact CTA
    ========================================================= */
@@ -1000,7 +1004,7 @@ kbd {
     .case-xl p:not(.case-kind), .timeline p:not(.when) { max-width: none; }
     .timeline li { grid-template-columns: 8.5rem 1fr; }
     .topbar, .skip, .status, .actions, .hero-visual,
-    .kbd-trigger, .filters, .palette, .toast, .proof, .services-grid .accordion, .cta, .footer { display: none !important; }
+    #faq, .kbd-trigger, .filters, .palette, .toast, .proof, .services-grid .accordion, .cta, .footer { display: none !important; }
     .print-only { display: flex !important; }
     .case.is-hidden { display: block !important; }
 

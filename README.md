@@ -2,7 +2,7 @@
 
 Full-stack developer (Laravel, Next.js, Flutter) building production, HR, construction and distribution systems at Rich-Tek IT Solutions Corporation.
 
-- Live site: open `index.html`
+- Live site: https://micko-d.github.io/MickoD/
 - Resume: click **Save resume as PDF** on the site (prints a one-page resume)
 - Light and dark mode follow your system setting, with a toggle in the header
 
