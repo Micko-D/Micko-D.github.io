@@ -1,6 +1,19 @@
 # Micko Domingo — Portfolio
 
-Full-stack developer (Laravel, Next.js, Flutter) building production, HR, construction and distribution systems at Rich-Tek IT Solutions Corporation.
+Full-stack developer (Laravel, Next.js, Flutter) from Pangasinan, Philippines.
+
+## Own product (built and owned by Micko Domingo, independent of any employer)
+
+- **Construction project management platform** (live: https://project-management-l1zb.onrender.com/): contracts and bills of quantities, variation orders, S-curve progress, site reports, timesheets, costing, billing, purchasing, HR and payroll. Laravel, Filament, Livewire, Supabase, Render.
+
+## Client work at Rich-Tek IT Solutions Corporation
+
+- Distribution ERP
+- HR information system
+- ISO-aligned construction project management system (a separate system from the own product above)
+- Poultry production management system
+- New features and reports for a distribution system dating from 2012
+- Visitor management system (in progress)
 
 - Live site: https://micko-d.github.io/
 - Resume: click **Save resume as PDF** on the site (prints a one-page resume)
