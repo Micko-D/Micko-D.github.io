@@ -6,7 +6,10 @@
 Micko Domingo is a full-stack developer from Pangasinan, Philippines, who builds business systems with Laravel, Next.js and Flutter. Micko has worked at Rich-Tek IT Solutions Corporation since September 2024.
 
 ## What has Micko Domingo built?
-A distribution ERP, an HR information system, two construction project management systems, a poultry production management system, and new features for a distribution system dating from 2012.
+Micko's own construction project management platform, plus client work for Rich-Tek IT Solutions: a distribution ERP, an HR information system, an ISO-aligned construction system, a poultry production management system, and new features for a distribution system dating from 2012.
+
+## What is Micko Domingo's own product?
+Micko Domingo's own product is a construction project management web app, built and owned by Micko independently of Rich-Tek IT Solutions. It is live and covers contracts and bills of quantities, variation orders, S-curve progress, site reports, timesheets, costing, billing, purchasing, HR and payroll. It is separate from the ISO-aligned construction system Micko rebuilt for Rich-Tek. Live app: https://project-management-l1zb.onrender.com/
 
 ## What is Micko Domingo's tech stack?
 Laravel, Filament, Livewire and Inertia on the back end; Next.js, React and Vue on the front end; Flutter for mobile; with Supabase, Docker, OrbStack, Render and DigitalOcean.
