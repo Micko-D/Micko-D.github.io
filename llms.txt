@@ -15,6 +15,6 @@ Laravel, Filament, Livewire and Inertia on the back end; Next.js, React and Vue 
 Yes. Micko is open to mid-level full-stack roles and can be reached at mickodomingo16@gmail.com.
 
 ## Links
-- Portfolio: https://micko-d.github.io/MickoD/
+- Portfolio: https://micko-d.github.io/
 - GitHub: https://github.com/Micko-D
 - LinkedIn: https://www.linkedin.com/in/mickod16/
