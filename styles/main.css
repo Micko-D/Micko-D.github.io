@@ -583,6 +583,14 @@ a { color: inherit; }
 .case-own .case-kind { color: #b9a5ff; }
 .case-own p:not(.case-kind):not(.owner) { color: var(--night-muted); }
 .case-link { align-self: flex-start; margin-top: .75rem; color: #b9a5ff; font-weight: 600; text-underline-offset: 4px; }
+.shots { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .75rem; margin-top: 1.5rem; }
+.shots a { grid-column: span 2; }
+.shots a:nth-child(-n+2) { grid-column: span 3; }
+.shots img { display: block; width: 100%; height: auto; border: 1px solid #3a3170; border-radius: 10px; }
+:root[data-theme="dark"] .shots-light, :root:not([data-theme="dark"]) .shots-dark { display: none; }
+@media screen and (min-width: 1001px) { .case-own { grid-column: 1 / -1; } }
+@media (max-width: 640px) { .shots a, .shots a:nth-child(-n+2) { grid-column: 1 / -1; } }
+@media print { .shots.shots-dark, .shots.shots-light { display: none; } }
 .case-own::before {
     background: radial-gradient(22rem circle at var(--mx, 50%) var(--my, 50%), rgba(166, 139, 255, .2), transparent 60%);
 }

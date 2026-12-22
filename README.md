@@ -1,10 +1,11 @@
 # Micko Domingo — Portfolio
 
-Full-stack developer (Laravel, Next.js, Flutter) from Pangasinan, Philippines.
+Full-stack developer (Laravel, Next.js, Flutter) from Pangasinan, Philippines, working in Quezon City.
 
 ## Own product (built and owned by Micko Domingo, independent of any employer)
 
-- **Construction project management platform** (live: https://project-management-l1zb.onrender.com/): contracts and bills of quantities, variation orders, S-curve progress, site reports, timesheets, costing, billing, purchasing, HR and payroll. Laravel, Filament, Livewire, Supabase, Render.
+- **Construction project management platform** (live: https://project-management-l1zb.onrender.com/): contracts and bills of quantities, variation orders, S-curve progress, site reports, timesheets, costing, billing, purchasing, HR and payroll. Used by a construction company with 17 users. Laravel, Filament, Livewire, Supabase, Render.
+- **Resmo** (in progress): a collaborative expense tracker in Flutter and Firebase.
 
 ## Client work at Rich-Tek IT Solutions Corporation
 
